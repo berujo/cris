@@ -1,0 +1,14 @@
+{
+  "moeda_base": "EUR",
+  "perfil": "misto",
+  "nucleo_pct_alvo": 70,
+  "taticao_pct_alvo": 30,
+  "max_posicao_pct": 10,
+  "max_posicao_tatica_pct": 5,
+  "max_sector_pct": 30,
+  "max_pais_pct": 60,
+  "stop_tatico_pct": 15,
+  "alerta_queda_posicao_pct": 20,
+  "min_confianca_para_comprar": "media",
+  "watchlist": []
+}
